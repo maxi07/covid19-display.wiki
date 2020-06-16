@@ -1,0 +1,1 @@
+The data is being retrieved from the public available [API](https://www.trackcorona.live/api). I am not responsible for the validation of the displayed data!
